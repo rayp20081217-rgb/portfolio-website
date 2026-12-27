@@ -1416,4 +1416,46 @@ textarea {
     transition-duration: 0.01ms !important;
   }
 }
-```
+.project-preview {
+  position: relative;
+  height: 175px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+}
+
+.project-thumb {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s var(--transition);
+}
+
+.project-card:hover .project-thumb {
+  transform: scale(1.06);
+}
+
+/* Dark gradient scrim so text stays high-contrast over photos */
+.project-preview::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(8, 11, 20, 0.15) 0%,
+    rgba(8, 11, 20, 0.85) 100%
+  );
+  z-index: 1;
+}
+
+.preview-overlay {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
