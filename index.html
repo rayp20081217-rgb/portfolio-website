@@ -508,200 +508,559 @@
                             <span></span><span></span><span></span>
                         </div>
                     </div>
+                    
+        <!-- GALLERY SECTION -->
+        <section class="section section-block section-tinted" id="gallery">
 
-                        <h3>HTML</h3>
-          <p>Building structured, accessible web pages.</p>
-          <div class="progress" role="progressbar" aria-label="HTML proficiency"
-            aria-valuenow="95" aria-valuemin="0" aria-valuemax="100">
-            <span style="width:95%"></span>
-          </div>
-          <div class="skill-meta"><span>Proficiency</span><span>95%</span></div>
-        </article>
+            <div class="section-heading">
+                <span class="eyebrow">A LITTLE MORE ABOUT MY JOURNEY</span>
+                <h2>My <span class="gradient-text">Gallery</span></h2>
+                <p>A collection of moments, creativity and digital work.</p>
+            </div>
 
-        <article class="skill-card">
-          <div class="skill-top"><i class="fab fa-css3-alt css-icon" aria-hidden="true"></i><span>02</span></div>
-          <h3>CSS</h3>
-          <p>Creating responsive layouts and modern interfaces.</p>
-          <div class="progress" role="progressbar" aria-label="CSS proficiency"
-            aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
-            <span style="width:90%"></span>
-          </div>
-          <div class="skill-meta"><span>Proficiency</span><span>90%</span></div>
-        </article>
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="personal">Personal</button>
+                <button class="filter-btn" data-filter="creative">Creative</button>
+                <button class="filter-btn" data-filter="work">Work</button>
+            </div>
 
-        <article class="skill-card">
-          <div class="skill-top"><i class="fab fa-js js-icon" aria-hidden="true"></i><span>03</span></div>
-          <h3>JavaScript</h3>
-          <p>Adding interactivity and useful functionality.</p>
-          <div class="progress" role="progressbar" aria-label="JavaScript proficiency"
-            aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
-            <span style="width:85%"></span>
-          </div>
-          <div class="skill-meta"><span>Proficiency</span><span>85%</span></div>
-        </article>
+            <div class="gallery-grid" id="galleryGrid">
 
-        <article class="skill-card">
-          <div class="skill-top"><i class="fas fa-pen-nib design-icon" aria-hidden="true"></i><span>04</span></div>
-          <h3>UI Design</h3>
-          <p>Designing intuitive and visually engaging interfaces.</p>
-          <div class="progress" role="progressbar" aria-label="UI Design proficiency"
-            aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
-            <span style="width:80%"></span>
-          </div>
-          <div class="skill-meta"><span>Proficiency</span><span>80%</span></div>
-        </article>
-      </div>
-    </section>
+                <button class="gallery-item gallery-large"
+                        data-category="personal"
+                        data-image="FB_IMG_16397095624801554.jpg"
+                        data-caption="Personal moments">
+                    <img src="FB_IMG_16397095624801554.jpg"
+                         alt="Personal gallery photo" loading="lazy">
+                    <span class="gallery-overlay">
+                        <span>Personal Moments</span>
+                        <i class="fas fa-expand"></i>
+                    </span>
+                </button>
 
-    <!-- Projects -->
-    <section class="section section-block" id="projects">
-      <div class="section-heading">
-        <span class="eyebrow">SELECTED WORK</span>
-        <h2>Featured <span class="gradient-text">Projects</span></h2>
-        <p>A selection of websites and systems I've worked on.</p>
-      </div>
+                <button class="gallery-item"
+                        data-category="personal"
+                        data-image="me.jpg"
+                        data-caption="A moment from my journey">
+                    <img src="me.jpg" alt="Raymond Peters" loading="lazy">
+                    <span class="gallery-overlay">
+                        <span>My Journey</span>
+                        <i class="fas fa-expand"></i>
+                    </span>
+                </button>
 
-      <div class="projects-grid">
-        <article class="project-card">
-          <div class="project-preview preview-portfolio">
-            <i class="fas fa-laptop-code" aria-hidden="true"></i>
-            <span>PERSONAL PORTFOLIO</span>
-            <div class="preview-lines" aria-hidden="true"><span></span><span></span><span></span></div>
-          </div>
-          <div class="project-info">
-            <span class="project-type">WEB DEVELOPMENT</span>
-            <h3>Portfolio Website</h3>
-            <p>A personal website showcasing skills, projects, and professional experience.</p>
-            <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-            <a href="https://raymond-peters.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
-              View Live Project <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                <button class="gallery-item"
+                        data-category="creative"
+                        data-image="logo.png"
+                        data-caption="Creative design work">
+                    <img src="logo.png" alt="Creative logo design" loading="lazy">
+                    <span class="gallery-overlay">
+                        <span>Creative Design</span>
+                        <i class="fas fa-expand"></i>
+                    </span>
+                </button>
+
+                <button class="gallery-item"
+                        data-category="work"
+                        data-image="Badge.jpg"
+                        data-caption="Achievement and recognition">
+                    <img src="Badge.jpg" alt="Badge and recognition" loading="lazy">
+                    <span class="gallery-overlay">
+                        <span>Recognition</span>
+                        <i class="fas fa-expand"></i>
+                    </span>
+                </button>
+
+                <button class="gallery-item gallery-wide"
+                        data-category="creative"
+                        data-image="Rayp.png"
+                        data-caption="RayP personal brand">
+                    <img src="Rayp.png" alt="RayP brand logo" loading="lazy">
+                    <span class="gallery-overlay">
+                        <span>RayP Brand</span>
+                        <i class="fas fa-expand"></i>
+                    </span>
+                </button>
+
+                <button class="gallery-item"
+                        data-category="work"
+                        data-image="IMG-20260707-WA0017.jpg"
+                        data-caption="Project and work moments">
+                    <img src="IMG-20260707-WA0017.jpg"
+                         alt="Project work" loading="lazy">
+                    <span class="gallery-overlay">
+                        <span>Work Moments</span>
+                        <i class="fas fa-expand"></i>
+                    </span>
+                </button>
+
+            </div>
+
+            <p class="gallery-note">
+                <i class="fas fa-info-circle"></i>
+                Select any image to view it in a larger format.
+            </p>
+
+        </section>
+
+        <!-- IMAGE LIGHTBOX -->
+        <div class="lightbox" id="lightbox" aria-hidden="true">
+
+            <button class="lightbox-close" id="lightboxClose"
+                    aria-label="Close image viewer">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <button class="lightbox-arrow lightbox-prev" id="lightboxPrev"
+                    aria-label="Previous image">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+
+            <figure>
+                <img src="" alt="" id="lightboxImage">
+                <figcaption id="lightboxCaption"></figcaption>
+            </figure>
+
+            <button class="lightbox-arrow lightbox-next" id="lightboxNext"
+                    aria-label="Next image">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+
+        </div>
+
+        <!-- CONTACT SECTION -->
+        <section class="section section-block" id="contact">
+
+            <div class="section-heading">
+                <span class="eyebrow">LET'S CONNECT</span>
+                <h2>Get In <span class="gradient-text">Touch</span></h2>
+                <p>Have a question, idea or project? Send me a message.</p>
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-info">
+
+                    <h3>Let's build something meaningful.</h3>
+
+                    <p>
+                        I'm interested in learning, sharing ideas and exploring
+                        opportunities to create useful digital experiences.
+                        Feel free to reach out.
+                    </p>
+
+                    <a href="mailto:raymondpeters@example.com"
+                       class="contact-method">
+                        <span class="method-icon">
+                            <i class="fas fa-envelope"></i>
+                        </span>
+                        <span>
+                            <small>Email</small>
+                            <strong>Send an email</strong>
+                        </span>
+                        <i class="fas fa-arrow-up-right-from-square method-arrow"></i>
+                    </a>
+
+                    <a href="https://wa.me/256751095302"
+                       target="_blank" rel="noopener"
+                       class="contact-method">
+                        <span class="method-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </span>
+                        <span>
+                            <small>WhatsApp</small>
+                            <strong>Chat with me</strong>
+                        </span>
+                        <i class="fas fa-arrow-up-right-from-square method-arrow"></i>
+                    </a>
+
+                    <a href="https://github.com/raymondpeters117"
+                       target="_blank" rel="noopener"
+                       class="contact-method">
+                        <span class="method-icon">
+                            <i class="fab fa-github"></i>
+                        </span>
+                        <span>
+                            <small>GitHub</small>
+                            <strong>Explore my repositories</strong>
+                        </span>
+                        <i class="fas fa-arrow-up-right-from-square method-arrow"></i>
+                    </a>
+
+                    <div class="contact-decoration">
+                        <i class="fas fa-code"></i>
+                        <span>Ideas become reality through code.</span>
+                    </div>
+
+                </div>
+
+                <form class="contact-form" id="contactForm">
+
+                    <div class="form-row">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name"
+                               placeholder="Enter your name"
+                               autocomplete="name" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="Enter your email"
+                               autocomplete="email" required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject"
+                               placeholder="What is your message about?"
+                               required>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message"
+                                  rows="5"
+                                  placeholder="Write your message here..."
+                                  required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary submit-btn"
+                            id="submitBtn">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+
+                    <p class="form-status" id="formStatus"
+                       role="status" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <a href="#home" class="brand footer-brand">
+                <img src="Rayp.png" alt="RayP Logo">
+                <span>Ray<span class="accent">P.</span></span>
             </a>
-          </div>
-        </article>
 
-        <article class="project-card">
-          <div class="project-preview preview-school">
-            <i class="fas fa-school" aria-hidden="true"></i>
-            <span>SCHOOL MANAGEMENT</span>
-            <div class="preview-lines" aria-hidden="true"><span></span><span></span><span></span></div>
-          </div>
-          <div class="project-info">
-            <span class="project-type">MANAGEMENT SYSTEM</span>
-            <h3>School System</h3>
-            <p>A digital platform designed to support school administration and daily operations.</p>
-            <div class="tag-list"><span>Dashboard</span><span>Web App</span><span>UI</span></div>
-            <a href="https://school-library-nine.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
-              View Live Project <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            <p>
+                Building ideas into digital experiences.
+            </p>
+
+            <div class="footer-socials">
+                <a href="https://github.com/raymondpeters117"
+                   target="_blank" rel="noopener" aria-label="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+
+                <a href="https://www.tiktok.com/@raypeters117"
+                   target="_blank" rel="noopener" aria-label="TikTok">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+
+                <a href="https://wa.me/256751095302"
+                   target="_blank" rel="noopener" aria-label="WhatsApp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+
+            <div class="copyright">
+                &copy; <span id="currentYear"></span> Raymond Peters.
+                All rights reserved.
+            </div>
+
+            <a href="#home" class="back-to-top" aria-label="Back to top">
+                <i class="fas fa-arrow-up"></i>
             </a>
-          </div>
-        </article>
 
-        <article class="project-card">
-          <div class="project-preview preview-farm">
-            <i class="fas fa-seedling" aria-hidden="true"></i>
-            <span>FARM MANAGEMENT</span>
-            <div class="preview-lines" aria-hidden="true"><span></span><span></span><span></span></div>
-          </div>
-          <div class="project-info">
-            <span class="project-type">TRACKING SYSTEM</span>
-            <h3>Farm Dashboard</h3>
-            <p>A dashboard for organizing farm finances, income, and expenses.</p>
-            <div class="tag-list"><span>Dashboard</span><span>Finance</span><span>Web App</span></div>
-            <a href="https://farm-system-ten.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
-              View Live Project <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
-            </a>
-          </div>
-        </article>
-      </div>
-    </section>
+        </div>
 
-    <!-- Gallery -->
-    <section class="section section-block section-tinted" id="gallery">
-      <div class="section-heading">
-        <span class="eyebrow">MOMENTS &amp; CREATIONS</span>
-        <h2>My <span class="gradient-text">Gallery</span></h2>
-        <p>A visual collection of personal photos, designs, achievements, and creative work.</p>
-      </div>
+    </footer>
 
-      <div class="gallery-filters" role="group" aria-label="Filter gallery">
-        <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All</button>
-        <button class="filter-btn" type="button" data-filter="photos" aria-pressed="false">Photos</button>
-        <button class="filter-btn" type="button" data-filter="designs" aria-pressed="false">Designs</button>
-        <button class="filter-btn" type="button" data-filter="projects" aria-pressed="false">Creative Work</button>
-      </div>
+    <!-- JAVASCRIPT -->
+    <script>
+    document.addEventListener("DOMContentLoaded", () => {
 
-      <div class="gallery-grid">
-        <button class="gallery-item gallery-large" type="button" data-category="photos"
-          data-full="FB_IMG_16397095624801554.jpg" data-caption="A moment from my journey">
-          <img src="FB_IMG_16397095624801554.jpg" alt="Raymond Peters portrait" loading="lazy">
-          <span class="gallery-overlay">
-            <span><small>PERSONAL PHOTOGRAPH</small><strong>A moment from my journey</strong></span>
-            <i class="fas fa-expand" aria-hidden="true"></i>
-          </span>
-        </button>
+        // MOBILE NAVIGATION
+        const menuToggle = document.getElementById("menuToggle");
+        const mainNav = document.getElementById("mainNav");
 
-        <button class="gallery-item" type="button" data-category="photos"
-          data-full="FB_IMG_16397097699887355.jpg" data-caption="Personal collection">
-          <img src="FB_IMG_16397097699887355.jpg" alt="Personal photograph" loading="lazy">
-          <span class="gallery-overlay">
-            <span><small>PHOTOGRAPHY</small><strong>Personal collection</strong></span>
-            <i class="fas fa-expand" aria-hidden="true"></i>
-          </span>
-        </button>
+        if (menuToggle && mainNav) {
+            menuToggle.addEventListener("click", () => {
+                const isOpen = mainNav.classList.toggle("active");
 
-        <button class="gallery-item" type="button" data-category="photos"
-          data-full="me.jpg" data-caption="A little about me">
-          <img src="me.jpg" alt="Raymond Peters" loading="lazy">
-          <span class="gallery-overlay">
-            <span><small>PERSONAL</small><strong>A little about me</strong></span>
-            <i class="fas fa-expand" aria-hidden="true"></i>
-          </span>
-        </button>
+                menuToggle.setAttribute("aria-expanded", String(isOpen));
+                menuToggle.innerHTML = isOpen
+                    ? '<i class="fas fa-times"></i>'
+                    : '<i class="fas fa-bars"></i>';
+            });
 
-        <button class="gallery-item" type="button" data-category="designs"
-          data-full="logo.png" data-caption="RayP logo design">
-          <img src="logo.png" alt="RayP logo design" loading="lazy">
-          <span class="gallery-overlay">
-            <span><small>GRAPHIC DESIGN</small><strong>RayP Logo</strong></span>
-            <i class="fas fa-expand" aria-hidden="true"></i>
-          </span>
-        </button>
+            mainNav.querySelectorAll("a").forEach(link => {
+                link.addEventListener("click", () => {
+                    mainNav.classList.remove("active");
+                    menuToggle.setAttribute("aria-expanded", "false");
+                    menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+                });
+            });
+        }
 
-        <button class="gallery-item" type="button" data-category="projects"
-          data-full="Badge.jpg" data-caption="Badge and achievement">
-          <img src="Badge.jpg" alt="Badge or achievement design" loading="lazy">
-          <span class="gallery-overlay">
-            <span><small>CREATIVE WORK</small><strong>Badge &amp; Achievement</strong></span>
-            <i class="fas fa-expand" aria-hidden="true"></i>
-          </span>
-        </button>
+        // HEADER SCROLL EFFECT
+        const header = document.getElementById("header");
 
-        <button class="gallery-item" type="button" data-category="designs"
-          data-full="Rayp.png" data-caption="RayP branding">
-          <img src="Rayp.png" alt="RayP brand graphic" loading="lazy">
-          <span class="gallery-overlay">
-            <span><small>BRANDING</small><strong>RayP Identity</strong></span>
-            <i class="fas fa-expand" aria-hidden="true"></i>
-          </span>
-        </button>
+        function updateHeader() {
+            if (header) {
+                header.classList.toggle("scrolled", window.scrollY > 30);
+            }
+        }
 
-        <button class="gallery-item gallery-wide" type="button" data-category="projects"
-          data-full="IMG-20260707-WA0017.jpg" data-caption="A project from my collection">
-          <img src="IMG-20260707-WA0017.jpg" alt="Creative project from my collection" loading="lazy">
-          <span class="gallery-overlay">
-            <span><small>PROJECT SHOWCASE</small><strong>Creative Work</strong></span>
-            <i class="fas fa-expand" aria-hidden="true"></i>
-          </span>
-        </button>
-      </div>
+        window.addEventListener("scroll", updateHeader);
+        updateHeader();
 
-      <p class="gallery-note"><i class="fas fa-info-circle" aria-hidden="true"></i> Select any image to view it in full size.</p>
-    </section>
+        // TYPEWRITER EFFECT
+        const typedElement = document.getElementById("typed");
 
-    <!-- Gallery lightbox -->
-    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true"
-      aria-label="Gallery image viewer" aria-hidden="true">
-      <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close image viewer">
-        <i class="fas fa-times" aria-hidden="true"></i>
-      </button>
-      <button class="lightbox-arrow lightbox-prev" id="lightboxP
+        if (typedElement) {
+            const words = [
+                "Web Developer",
+                "UI Designer",
+                "ICT Student",
+                "Digital Creator"
+            ];
+
+            let wordIndex = 0;
+            let characterIndex = 0;
+            let deleting = false;
+
+            function typeEffect() {
+                const currentWord = words[wordIndex];
+
+                if (deleting) {
+                    characterIndex--;
+                } else {
+                    characterIndex++;
+                }
+
+                typedElement.textContent =
+                    currentWord.substring(0, characterIndex);
+
+                let delay = deleting ? 55 : 100;
+
+                if (!deleting && characterIndex === currentWord.length) {
+                    deleting = true;
+                    delay = 1500;
+                } else if (deleting && characterIndex === 0) {
+                    deleting = false;
+                    wordIndex = (wordIndex + 1) % words.length;
+                    delay = 400;
+                }
+
+                setTimeout(typeEffect, delay);
+            }
+
+            typeEffect();
+        }
+
+        // ACTIVE NAVIGATION LINK
+        const sections = document.querySelectorAll("main section[id]");
+        const navLinks = document.querySelectorAll(".nav-link");
+
+        if ("IntersectionObserver" in window) {
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        navLinks.forEach(link => {
+                            link.classList.toggle(
+                                "active",
+                                link.getAttribute("href") ===
+                                "#" + entry.target.id
+                            );
+                        });
+                    }
+                });
+            }, {
+                rootMargin: "-35% 0px -55% 0px"
+            });
+
+            sections.forEach(section => observer.observe(section));
+        }
+
+        // GALLERY FILTERS
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const galleryItems = document.querySelectorAll(".gallery-item");
+
+        filterButtons.forEach(button => {
+            button.addEventListener("click", () => {
+                const filter = button.dataset.filter;
+
+                filterButtons.forEach(item => {
+                    item.classList.remove("active");
+                });
+
+                button.classList.add("active");
+
+                galleryItems.forEach(item => {
+                    const category = item.dataset.category;
+
+                    item.hidden = !(
+                        filter === "all" || category === filter
+                    );
+                });
+            });
+        });
+
+        // IMAGE LIGHTBOX
+        const lightbox = document.getElementById("lightbox");
+        const lightboxImage = document.getElementById("lightboxImage");
+        const lightboxCaption = document.getElementById("lightboxCaption");
+        const lightboxClose = document.getElementById("lightboxClose");
+        const lightboxPrev = document.getElementById("lightboxPrev");
+        const lightboxNext = document.getElementById("lightboxNext");
+
+        let currentGallery = [];
+        let currentImageIndex = 0;
+
+        function showImage(index) {
+            if (!currentGallery.length) return;
+
+            currentImageIndex =
+                (index + currentGallery.length) % currentGallery.length;
+
+            const item = currentGallery[currentImageIndex];
+
+            lightboxImage.src = item.dataset.image;
+            lightboxImage.alt = item.dataset.caption || "Gallery image";
+            lightboxCaption.textContent = item.dataset.caption || "";
+
+        }
+
+        function openLightbox(item) {
+            currentGallery = Array.from(galleryItems).filter(
+                galleryItem => !galleryItem.hidden
+            );
+
+            currentImageIndex = currentGallery.indexOf(item);
+
+            if (currentImageIndex < 0) return;
+
+            showImage(currentImageIndex);
+
+            lightbox.classList.add("active");
+            lightbox.setAttribute("aria-hidden", "false");
+            document.body.style.overflow = "hidden";
+
+            lightboxClose.focus();
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove("active");
+            lightbox.setAttribute("aria-hidden", "true");
+            document.body.style.overflow = "";
+            lightboxImage.src = "";
+        }
+
+        galleryItems.forEach(item => {
+            item.addEventListener("click", () => {
+                openLightbox(item);
+            });
+        });
+
+        lightboxClose.addEventListener("click", closeLightbox);
+
+        lightboxPrev.addEventListener("click", () => {
+            showImage(currentImageIndex - 1);
+        });
+
+        lightboxNext.addEventListener("click", () => {
+            showImage(currentImageIndex + 1);
+        });
+
+        lightbox.addEventListener("click", event => {
+            if (event.target === lightbox) {
+                closeLightbox();
+            }
+        });
+
+        document.addEventListener("keydown", event => {
+            if (!lightbox.classList.contains("active")) return;
+
+            if (event.key === "Escape") {
+                closeLightbox();
+            }
+
+            if (event.key === "ArrowLeft") {
+                showImage(currentImageIndex - 1);
+            }
+
+            if (event.key === "ArrowRight") {
+                showImage(currentImageIndex + 1);
+            }
+        });
+
+        // EMAILJS CONFIGURATION
+        // Replace these placeholders with your own EmailJS credentials.
+        const EMAILJS_PUBLIC_KEY = "YOUR_PUBLIC_KEY";
+        const EMAILJS_SERVICE_ID = "YOUR_SERVICE_ID";
+        const EMAILJS_TEMPLATE_ID = "YOUR_TEMPLATE_ID";
+
+        const contactForm = document.getElementById("contactForm");
+        const submitBtn = document.getElementById("submitBtn");
+        const formStatus = document.getElementById("formStatus");
+
+        if (typeof emailjs !== "undefined" &&
+            EMAILJS_PUBLIC_KEY !== "YOUR_PUBLIC_KEY") {
+            emailjs.init({
+                publicKey: EMAILJS_PUBLIC_KEY
+            });
+        }
+
+        if (contactForm) {
+            contactForm.addEventListener("submit", async event => {
+                event.preventDefault();
+
+                if (EMAILJS_PUBLIC_KEY === "YOUR_PUBLIC_KEY" ||
+                    EMAILJS_SERVICE_ID === "YOUR_SERVICE_ID" ||
+                    EMAILJS_TEMPLATE_ID === "YOUR_TEMPLATE_ID") {
+
+                    formStatus.textContent =
+                        "Contact form setup is incomplete. Please configure EmailJS first.";
+                    formStatus.className = "form-status error";
+                    return;
+                }
+
+                const buttonContent = submitBtn.innerHTML;
+
+                submitBtn.disabled = true;
+                submitBtn.innerHTML =
+                    '<i class="fas fa-spinner fa-spin"></i> Sending...';
+
+                formStatus.textContent = "";
+                formStatus.className = "form-status";
+
+                try {
+                    await emailjs.sendForm(
+                        EMAILJS_SERVICE_ID,
+                        EMAILJS_TEMPLATE_ID,
+                        contactForm
+                    );
+
+                    formStatus.textContent =
+                        "Your message has been sent successfully!";
+                    formStatus.className = "form-status success";
+
+                    </script>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
